@@ -24,12 +24,12 @@ export default function App() {
     if (isValid) {
       setResult({
         status: "valid",
-        message: `🎉 Success! ${originalNum} is an Armstrong number because the sum of its powers equals ${computedSum}.`
+        message: `Success! ${originalNum} is an Armstrong number because the sum of its powers equals ${computedSum}.`
       });
     } else {
       setResult({
         status: "invalid",
-        message: `❌ Failed. ${originalNum} is not an Armstrong number. The sum of its powers calculated out to ${computedSum}.`
+        message: `Failed. ${originalNum} is not an Armstrong number. The sum of its powers calculated out to ${computedSum}.`
       });
     }
   };
